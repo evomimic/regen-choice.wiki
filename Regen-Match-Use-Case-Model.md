@@ -1,4 +1,4 @@
-This is the home page for initial RegenMatch Use Case Model. 
+This is the home page for initial _**RegenMatch Use Case Model**_. 
 
 ## Use Case Model Diagram
 
