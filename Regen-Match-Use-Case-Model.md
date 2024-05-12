@@ -1,5 +1,3 @@
-# MAP Prototype 1 Use Case Model
-
 This is the home page for initial RegenMatch Use Case Model. 
 
 ## Use Case Model Diagram
