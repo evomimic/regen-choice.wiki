@@ -4,7 +4,7 @@ This is the home page for initial _**RegenMatch Use Case Model**_.
 
 The following diagram depicts the use cases under consideration for implementation in the Regen Match Proof-of-Concept Prototype. 
 
-![image](https://github.com/evomimic/regen-match/assets/17620758/eaf13b5a-4b33-49bc-bd82-d5fd61aae51c)
+![image](https://github.com/evomimic/regen-match/assets/17620758/eeeaeb0d-03d8-4f08-922f-3b82d29759eb)
 
 
 The use cases are grouped into three subsystems:
