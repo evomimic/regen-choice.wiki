@@ -14,7 +14,7 @@
 
 ## Main Flow
 
-1. This use case starts when an Agent selects Initiate New Connection Request.
+1. This use case starts when an Agent selects **_Initiate New Connection Request_**.
 2. The system responds presenting a New Connection Request page that prompts the Agent to select a Connection Request Type from a list of available types.
 3. ...
 
