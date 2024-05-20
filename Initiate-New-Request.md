@@ -1,4 +1,4 @@
-**Description:** This use case enables an Agent to initiate a new Connection Offer. At the conclusion of this use case, a Matchmaking system will have accepted the new offer and will begin looking for candidate matches (in the background).
+**Description:** This use case enables an Agent to initiate a new Connection Offer of for a specific OfferType. At the conclusion of this use case, the Matchmaking system will have accepted the new offer and will begin looking for candidate matches (in the background).
 
 **Actor:** Agent
 
@@ -19,5 +19,6 @@
 3. The Agent selects an _Offer Type_
 4. The system displays the **_Define Your Offer_** frame that is pre-populated with type-specific attributes. The system prompts the agent to provide:
   * attributes of the offer itself (i.e., answers for criteria associated with this OfferType)
-  * requirements
+  * requirements o
+
 ## Alternate Flows
