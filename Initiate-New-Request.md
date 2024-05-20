@@ -1,4 +1,4 @@
-**Description:** This use case enables an Agent to initiate a new ConnectionRequest. At the conclusion of this use case, a Matchmaking system will have accepted the new request and will begin looking for candidate matches (in the background).
+**Description:** This use case enables an Agent to initiate a new Connection Offer. At the conclusion of this use case, a Matchmaking system will have accepted the new offer and will begin looking for candidate matches (in the background).
 
 **Actor:** Agent
 
@@ -9,13 +9,15 @@
 
 **Post-conditions:**
 
-* Agent will have a new Active Request in the Matchmaking System
+* Agent will have a new Active Offer in the Matchmaking System
 **Assumptions:**
 
 ## Main Flow
 
-1. This use case starts when an Agent selects **_Initiate New Connection Request_**.
-2. The system responds presenting a New Connection Request page that prompts the Agent to select a Connection Request Type from a list of available types.
-3. ...
-
+1. This use case starts when an Agent selects **_Initiate New Connection Offer**.
+2. The system responds presenting a _**Select Offer Type**_ page that prompts the Agent to select from a list of available types.
+3. The Agent selects an _Offer Type_
+4. The system displays the **_Define Your Offer_** frame that is pre-populated with type-specific attributes. The system prompts the agent to provide:
+  * attributes of the offer itself (i.e., answers for criteria associated with this OfferType)
+  * requirements
 ## Alternate Flows
