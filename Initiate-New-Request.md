@@ -1,4 +1,4 @@
-**Description:** This use case enables an Agent to initiate a new Connection Offer of for a specific OfferType. At the conclusion of this use case, the Matchmaking system will have accepted the new offer and will begin looking for candidate matches (in the background).
+**Description:** This use case enables an Agent to initiate a new Connection Offer of for a specific ConnectionType. At the conclusion of this use case, the Matchmaking system will have accepted the new offer and will begin looking for candidate matches (in the background).
 
 **Actor:** Agent
 
