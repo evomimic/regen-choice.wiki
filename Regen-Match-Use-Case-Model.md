@@ -7,9 +7,9 @@ The following diagram depicts the use cases under consideration for implementati
 ![image](https://github.com/evomimic/regen-match/assets/17620758/ddf9645a-61fd-447a-be34-1f2f93cea7e7)
 
 The use cases are grouped into three subsystems:
-1. Matchmaking Subsystem
-2. Connection Type Stewardship Subsystem
-3. Agent Property Types Stewardship Subsystem
+1. _**Matchmaking Subsystem**_ -- an information system that orchestrates the connection process among pools of agents.
+2. _**Connection Type Stewardship Subsyste**_m -- Used by Connection Type Stewards to define and evolve the ontology of possible Connection Types, including the roles and attributes for each type.
+3. _**Agent Property Types Subsystem**_ -- Used by Agent Property Type Stewards to define and evolve the ontology of possible property types whose values characterize agents.
 
 Each subsystem and use case are described on their own wiki pages. Use cases are written from the perspective of their initiating actor (_Agent_) describing only what is visible to the actor, not internal processes.
 
