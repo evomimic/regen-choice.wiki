@@ -8,7 +8,7 @@ The following diagram depicts the use cases under consideration for implementati
 
 The use cases are grouped into three subsystems:
 1. _**Matchmaking Subsystem**_ -- an information system that orchestrates the connection process among pools of agents.
-2. _**Connection Type Stewardship Subsyste**_m -- Used by Connection Type Stewards to define and evolve the ontology of possible Connection Types, including the roles and attributes for each type.
+2. _**Connection Type Stewardship Subsystem**_ -- Used by Connection Type Stewards to define and evolve the ontology of possible Connection Types, including the roles and attributes for each type.
 3. _**Agent Property Types Subsystem**_ -- Used by Agent Property Type Stewards to define and evolve the ontology of possible property types whose values characterize agents.
 
 Each subsystem and use case are described on their own wiki pages. Use cases are written from the perspective of their initiating actor (_Agent_) describing only what is visible to the actor, not internal processes.
