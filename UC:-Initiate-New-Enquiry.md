@@ -20,7 +20,7 @@
     * [employment](https://wiki.simongrant.org/doku.php/ch:employment) of people by organisations, usually paid, sometimes unpaid
     * _**playing**_
 
-3. The Requesting Agent selects the desired Enquiry Type_
+3. The Requesting Agent selects the desired _Enquiry Type_
 1. If only one role is defined for the selected Enquiry Type, skip to step X. Otherwise, the system responds by presenting the _Roles_ defined for the specified Enquiry Type and prompts the agent to select the role they will be playing in this connection. 
 1. The Requesting Agent selects the _Role_ they will be playing in this connection.
 1. The system responds by presenting the Enquiry Details Form_ for the selected Enquiry Type and Role. This form is divided into _Attributes_ and _Requirements_ sections. The _Attributes Section_ is used to specify attributes of the Requesting Agent themselves and of the desired connection. The _Requirements Section_ is used to specify required characteristics of the other role(s) involved in this connection. The set of possible _attribute types_ and _requirement types_ depends upon Enquiry Type_ and _Role_. A given Enquiry Type_ / _Role_ combination may **require** that values be supplied for some _attributes_ or _requirements_. Other values may be **optional**. The Enquiry Details Form_ will pre-populate values for required attributes from the Requesting Agent's profile, if available. 
