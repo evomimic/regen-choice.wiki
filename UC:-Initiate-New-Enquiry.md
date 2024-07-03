@@ -18,6 +18,7 @@
     * individuals [helping](https://wiki.simongrant.org/doku.php/ch:helping) or serving other individuals, including trades and many other services
     * people [joining](https://wiki.simongrant.org/doku.php/ch:joining) groups, such as clubs, associations, religious bodies 
     * [employment](https://wiki.simongrant.org/doku.php/ch:employment) of people by organisations, usually paid, sometimes unpaid
+    * _**playing**_
 
 3. The Requesting Agent selects the desired Enquiry Type_
 1. If only one role is defined for the selected Enquiry Type, skip to step X. Otherwise, the system responds by presenting the _Roles_ defined for the specified Enquiry Type and prompts the agent to select the role they will be playing in this connection. 
