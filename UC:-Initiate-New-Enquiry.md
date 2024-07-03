@@ -10,7 +10,7 @@
 **Assumptions:**
 
 ## Main Flow
-1. This use case starts when the Requesting Agent selects the Initiate New Enquiry action from the Regen Match Home Page.
+1. This use case starts when the Requesting Agent selects the Initiate New Enquiry action from the _Regen Match Home Page_.
 1. The system responds by presenting the _Select Enquiry Type dialog_ that presents the set of _Enquiry Types_ available within the system and prompts them to select the desired Enquiry Type_. Examples of Enquiry Types_ include:
     * [sharing](https://wiki.simongrant.org/doku.php/ch:sharing) including dating/relationships, interests, activities
     * [collaborating](https://wiki.simongrant.org/doku.php/ch:collaborating) in business partnerships, collectives, ventures, etc.
@@ -23,7 +23,7 @@
 3. The Requesting Agent selects the desired _Enquiry Type_
 1. If only one role is defined for the selected Enquiry Type, skip to step X. Otherwise, the system responds by presenting the _Roles_ defined for the specified Enquiry Type and prompts the agent to select the role they will be playing in this connection. 
 1. The Requesting Agent selects the _Role_ they will be playing in this connection.
-1. The system responds by presenting the Enquiry Details Form_ for the selected Enquiry Type and Role. This form is divided into _Attributes_ and _Requirements_ sections. The _Attributes Section_ is used to specify attributes of the Requesting Agent themselves and of the desired connection. The _Requirements Section_ is used to specify required characteristics of the other role(s) involved in this connection. The set of possible _attribute types_ and _requirement types_ depends upon Enquiry Type_ and _Role_. A given Enquiry Type_ / _Role_ combination may **require** that values be supplied for some _attributes_ or _requirements_. Other values may be **optional**. The Enquiry Details Form_ will pre-populate values for required attributes from the Requesting Agent's profile, if available. 
+1. The system responds by presenting the _Enquiry Details Form_ for the selected Enquiry Type and Role. This form is divided into _Attributes_ and _Requirements_ sections. The _Attributes Section_ is used to specify attributes of the Requesting Agent themselves and of the desired connection. The _Requirements Section_ is used to specify required characteristics of the other role(s) involved in this connection. The set of possible _attribute types_ and _requirement types_ depends upon Enquiry Type_ and _Role_. A given Enquiry Type_ / _Role_ combination may **require** that values be supplied for some _attributes_ or _requirements_. Other values may be **optional**. The Enquiry Details Form_ will pre-populate values for required attributes from the Requesting Agent's profile, if available. 
 1. The Requesting Agent supplies values for _attributes_ and/or _requirements_ and Submits the form. 
 1. The system will update the Requesting Agent's profile with values for any attributes not previously stored. The system then searches for other requests are determines whether they are _Matches_ or _Possibles_ and presents the results on the _Candidate Matching Form_. Matches are shown as `Matches` (count). If there are any Possibles, the Candidate Matching Form also presents a rank-ordered list of questions with a count of the number of Candidate Matches that are potential matches if that question is answered. 
 1. This use case ends.
@@ -32,9 +32,12 @@
 ## Alternate Flows
 
 ## Wireframes
-MAP Home Page:
 
-![image](https://github.com/evomimic/map-proto1/assets/17620758/f3b2b88a-f8ca-45b3-aeb8-aeed8278f1e8)
+###Regen Match Home Page:
+
+### Select Enquiry Type dialog
+
+### Enquiry Details Form
 
 ## Issues
 
