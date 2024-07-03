@@ -25,8 +25,9 @@
 1. The Requesting Agent selects the _Role_ they will be playing in this connection. If there are some required attributes for this Enquiry Type for which the Requesting Agent has not yet provided answers, follow _Alternate Flow: Provide Required Attributes_.
 1. The system responds by presenting the _Enquiry Details Form_ for the selected Enquiry Type and Role. This form contains a  _Requirements_ section that is used to specify required characteristics of the other role(s) involved in this connection. The set of possible _attribute types_ and _requirement types_ depends upon Enquiry Type_ and _Role_. A given Enquiry Type_ / _Role_ combination may **require** that values be supplied for some _attributes_ or _requirements_. Other values may be **optional**. 
 1. The Requesting Agent supplies values for _requirements_ and Submits the form. 
-1. The system then searches for other requests and determines whether they are _Matches_ or _Possibles_ and presents the results on the _Candidate Matching Form_. Matches are shown as `Matches` (count). If there are any Possibles, the Candidate Matching Form also presents a rank-ordered list of questions with a count of the number of Candidate Matches that are potential matches if that question is answered. 
-1. The Requesting Agent provides one or more answers to questions and resubmits. Resume flow back at Step 8.
+1. The system then searches for other requests and determines whether they are _Matches_ or _Possibles_ and presents the results on the _Candidate Matching Form_. Matches are shown as `Matches` (count). If there are any Possibles, the Candidate Matching Form also presents a rank-ordered list of questions with a count of the number of Candidate Matches that are potential matches if that question is answered. This form offers the option to proceed to _View Matches and Propose Connection_ or .
+1. The Requesting Agent selects their desire option.
+1. If the Requesting Agent selected _Answer More Questions_ include Use Case: Answer Questions. Otherwise (agent selected _View Matches and Propose Connection_), the system presents the _View Candidate Matches Form_. 
 1. This use case ends.
 
 
@@ -42,6 +43,8 @@ The system will update the Requesting Agent's profile with values for any attrib
 ### Select Enquiry Type dialog
 
 ### Enquiry Details Form
+
+### View Candidate Matches Form
 
 ## Issues
 
