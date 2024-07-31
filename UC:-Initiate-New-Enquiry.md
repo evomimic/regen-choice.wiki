@@ -21,11 +21,11 @@
     * _**playing**_
 
 3. The Requesting Agent selects the desired _Enquiry Type_
-1. If only one role is defined for the selected Enquiry Type, skip to step X. Otherwise, the system responds by presenting the _Roles_ defined for the specified Enquiry Type and prompts the agent to select the role they will be playing in this connection. 
-1. The Requesting Agent selects the _Role_ they will be playing in this connection. If there are some required attributes for this Enquiry Type for which the Requesting Agent has not yet provided answers, follow _Alternate Flow: Provide Required Attributes_.
-1. The system responds by presenting the _Enquiry Details Form_ for the selected Enquiry Type and Role. This form contains a  _Requirements_ section that is used to specify required characteristics of the other role(s) involved in this connection. The set of possible _attribute types_ and _requirement types_ depends upon Enquiry Type_ and _Role_. A given Enquiry Type_ / _Role_ combination may **require** that values be supplied for some _attributes_ or _requirements_. Other values may be **optional**. 
+1. If only one role is defined for the selected Enquiry Type, skip to step 6. Otherwise, the system responds by presenting the _Roles_ defined for the specified Enquiry Type and prompts the agent to select the role they will be playing in this connection. 
+1. The Requesting Agent selects the _Role_ they will be playing in this connection. 
+1. The system responds by presenting the _Enquiry Details Form_ for the selected Enquiry Type and Role. This form contains a  _Requirements_ section that is used to specify required characteristics of the other role(s) involved in this connection. The set of possible _attribute types_ and _requirement types_ depends upon _Enquiry Type_ and _Role_. A given _Enquiry Type_ / _Role_ combination may **require** that values be supplied for some _attributes_ or _requirements_. Other values may be **optional**. 
 1. The Requesting Agent supplies values for _requirements_ and Submits the form. 
-1. The system then searches for other requests and determines whether they are _Matches_ or _Possibles_ and presents the results on the _Candidate Matching Form_. Matches are shown as `Matches` (count). If there are any Possibles, the Candidate Matching Form also presents a rank-ordered list of questions with a count of the number of Candidate Matches that are potential matches if that question is answered. This form offers the option to proceed to _View Matches and Propose Connection_ or .
+1. The system then searches for _open enquiries_ and determines whether they are _Matches_ or _Possibles_ and presents the results on the _Candidate Matching Form_. Matches are shown as `Matches` (count). If there are any Possibles, the Candidate Matching Form also presents a rank-ordered list of questions with a count of the number of Candidate Matches that are potential matches if that question is answered. This form offers the option to proceed to _View Matches and Propose Connection_ or .
 1. The Requesting Agent selects their desire option.
 1. If the Requesting Agent selected _Answer More Questions_ include Use Case: Answer Questions. Otherwise (agent selected _View Matches and Propose Connection_), the system presents the _View Candidate Matches Form_. 
 1. This use case ends.
@@ -38,7 +38,9 @@ The system will update the Requesting Agent's profile with values for any attrib
 
 ## Wireframes
 
-###Regen Match Home Page:
+For each of the following, provide an image that illustrates what information is displayed and what actions/options are being offered.
+
+### Regen Match Home Page:
 
 ### Select Enquiry Type dialog
 
@@ -58,6 +60,6 @@ The system will update the Requesting Agent's profile with values for any attrib
 
 !![image](https://github.com/user-attachments/assets/40dbccbd-2ce4-45d8-8dfd-5563fe1f5e9a)
 
-![image](https://github.com/user-attachments/assets/3b66ac95-1b1d-43c8-97c0-1e96c5adfdc9)
+![image](https://github.com/user-attachments/assets/f1097e5f-fe09-47b2-b4ac-fb24d927d3c3)
 
 
