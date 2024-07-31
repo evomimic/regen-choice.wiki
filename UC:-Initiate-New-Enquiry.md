@@ -56,8 +56,8 @@ The system will update the Requesting Agent's profile with values for any attrib
 
 * The actions hierarchy for the Canvas Tool Bar is shown in the following figure:
 
-![](https://github.com/evomimic/map-proto1/blob/0651866b34956d79c7a08266bb87d88465000455/images/CanasToolBar-Proto1.png)
+!![image](https://github.com/user-attachments/assets/40dbccbd-2ce4-45d8-8dfd-5563fe1f5e9a)
 
-* See [images folder](https://github.com/evomimic/map-proto1/tree/main/images) for **MAP Icon** and **DAHN Icon** images.
+![image](https://github.com/user-attachments/assets/3b66ac95-1b1d-43c8-97c0-1e96c5adfdc9)
 
 
