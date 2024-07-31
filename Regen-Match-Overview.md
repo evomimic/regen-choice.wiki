@@ -1,5 +1,10 @@
 I am (humbly) suggesting Regen Match is really about Connecting people and organizations with each other.
 
+## Architecture Diagram
+
+![image](https://github.com/user-attachments/assets/e3f49038-d5b4-4e51-a960-c25ff2b0cbc4)
+
+
 ## Architectural Elements
 * _**Agent**_ a person or organization seeking a connection.
 * **_Agent Properties Commons_** -- a decentralized, distributed, democratically governed social system that defines and evolves a set of _attribute types_ whose values characterize Agents. Examples could include birthdate, gender identity, specific interests, income, relationship status. See [Sharing: interest; activity; relationship](https://wiki.simongrant.org/doku.php/ch:sharing) for many other examples.
