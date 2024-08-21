@@ -41,11 +41,21 @@ The system will update the Requesting Agent's profile with values for any attrib
 For each of the following, provide an image that illustrates what information is displayed and what actions/options are being offered.
 
 ### Regen Match Home Page:
-See https://www.simongrant.org/CHOICES/userinterface/enquiry-types.html
+* Starting page for newcomers: https://www.simongrant.org/CHOICES/userinterface/registration.html
+* Then: https://www.simongrant.org/CHOICES/userinterface/user-preferences.html
+* then as below
 
 ### Select Enquiry Type dialog
+* For returning users: https://www.simongrant.org/CHOICES/userinterface/enquiry-types.html
 
-### Enquiry Details Form
+Interface provides outline info on the different type of enquiry, and how many the user currently has of each type. 
+User chooses which type of enquiry they want to 
+
+### Enquiries of a particular type
+* https://www.simongrant.org/CHOICES/userinterface/enquiries-of-type.html
+
+### Enquiry Details Form (single enquiry)
+* For a new enquiry: https://www.simongrant.org/CHOICES/userinterface/enquiry-basics.html
 
 ### View Candidate Matches Form
 
