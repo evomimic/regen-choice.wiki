@@ -55,7 +55,9 @@ User chooses which type of enquiry they want to
 * https://www.simongrant.org/CHOICES/userinterface/enquiries-of-type.html
 
 ### Enquiry Details Form (single enquiry)
-* For a new enquiry: https://www.simongrant.org/CHOICES/userinterface/enquiry-basics.html
+* For a new enquiry:
+    * first  https://www.simongrant.org/CHOICES/userinterface/enquiry-basics.html
+    * then https://www.simongrant.org/CHOICES/userinterface/enquiry-location.html
 
 ### View Candidate Matches Form
 
