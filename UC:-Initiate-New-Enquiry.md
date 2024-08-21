@@ -41,6 +41,7 @@ The system will update the Requesting Agent's profile with values for any attrib
 For each of the following, provide an image that illustrates what information is displayed and what actions/options are being offered.
 
 ### Regen Match Home Page:
+See https://www.simongrant.org/CHOICES/userinterface/enquiry-types.html
 
 ### Select Enquiry Type dialog
 
